@@ -8,6 +8,7 @@
 #define SERVICES_INC_FLIGHT_CONTROLLER_H
 
 #include <stdint.h>
+#include "dorne_types.h"
 
 #define KP_GAIN
 #define KD_GAIN

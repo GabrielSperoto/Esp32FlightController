@@ -14,7 +14,8 @@
 /**
  * @brief Runs the aplication code.
  */
-void App_run(void);
+ 
+void App_runTask(void);
 
 
 
